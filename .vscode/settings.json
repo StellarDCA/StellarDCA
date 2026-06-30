@@ -1,0 +1,8 @@
+{
+  "git.autoRepositoryDetection": "subFolders",
+  "git.scanRepositories": [
+    "dca-vault-backend",
+    "dca-vault-contract",
+    "dca-vault-frontend"
+  ]
+}
